@@ -1,5 +1,7 @@
 # Agent Selma – Mission OpenClaw
 
+**▶ [Play it now](https://gkvoelkl.github.io/agentselma-game/)**
+
 <img src="screen.png" alt="Agent Selma title screen" width="320">
 
 A touch-friendly homage to the C64 classic *Elevator Action*, set inside the
